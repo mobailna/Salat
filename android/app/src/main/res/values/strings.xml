@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">أذكاري</string>
+    <string name="title_activity_main">أذكاري</string>
+    <string name="package_name">com.azkari.islamic</string>
+    <string name="custom_url_scheme">com.azkari.islamic</string>
+</resources>

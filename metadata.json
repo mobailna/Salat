@@ -1,0 +1,11 @@
+{
+  "name": "أذكاري",
+  "description": "منصة إسلامية متكاملة لمواقيت الصلاة، الأذكار، المسبحة، إذاعات القرآن، واتجاه القبلة مع دعم تشغيل الأذان وأدعية ما بعد الصلاة عشوائياً",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

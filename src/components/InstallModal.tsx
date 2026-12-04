@@ -190,23 +190,37 @@ cd android && ./gradlew assembleDebug`;
 
           {activeTab === 'apk' && (
             <div className="space-y-4">
-              <div className="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border border-emerald-200 dark:border-emerald-900/50 space-y-2">
+              <div className="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border border-emerald-200 dark:border-emerald-900/50 space-y-3">
                 <h3 className="text-sm font-bold text-emerald-950 dark:text-emerald-100 flex items-center gap-2">
                   <Package className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-                  مشروع أندرويد الأصلي جاهز للتصدير (Capacitor)
+                  ملف تثبيت أندرويد (APK) جاهز للتحميل المباشر
                 </h3>
                 <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                  تم تجهيز إعدادات أندرويد الكاملة وحزمة المشروع داخل مجلد{' '}
-                  <code className="font-mono bg-white dark:bg-slate-800 px-1.5 py-0.5 rounded text-emerald-700 dark:text-emerald-300">
-                    android/
-                  </code>{' '}
-                  مع صلاحيات الموقع الجغرافي والكاميرا والاهتزاز، لتوليد ملف APK مباشرة عبر Android Studio أو سطر الأوامر.
+                  تم تجميع وتوقيع حزمة أندرويد الأصلية لتطبيق أذكاري مع صلاحيات الموقع الجغرافي والقبلة والاهتزاز، ويمكنك تحميلها وتثبيتها مباشرة على أي هاتف أندرويد.
                 </p>
+                <a
+                  href="/azkari.apk"
+                  download="azkari.apk"
+                  className="w-full min-h-[48px] bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm rounded-xl flex items-center justify-center gap-2 shadow-sm transition-colors"
+                >
+                  <Download className="w-4 h-4" />
+                  <span className="tabular-nums">تحميل ملف أذكاري (azkari.apk · 5.9 MB)</span>
+                </a>
+              </div>
+
+              <div className="p-4 bg-slate-50 dark:bg-[#0d141a] rounded-2xl border border-slate-200 dark:border-slate-800 space-y-2">
+                <h4 className="text-xs font-bold text-slate-800 dark:text-white">
+                  خطوات التثبيت على هاتفك الأندرويد:
+                </h4>
+                <ol className="text-xs text-slate-600 dark:text-slate-300 space-y-1.5 list-decimal list-inside pr-1 leading-relaxed">
+                  <li>اضغط على زر التحميل بالأعلى لحفظ ملف <b>azkari.apk</b>.</li>
+                  <li>افتح الملف من الإشعارات أو مدير الملفات، ثم اسمح بالتثبيت من هذا المصدر عند الطلب.</li>
+                </ol>
               </div>
 
               <div className="p-4 bg-slate-900 rounded-2xl border border-slate-800 text-white space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-xs font-mono text-slate-400">أوامر بناء ملف APK على جهازك</span>
+                  <span className="text-xs font-mono text-slate-400">أوامر إعادة بناء APK من المصدر</span>
                   <button
                     type="button"
                     onClick={() => copyCode('apk', apkBuildCommands)}
@@ -219,21 +233,6 @@ cd android && ./gradlew assembleDebug`;
                 <pre className="text-xs font-mono text-emerald-300 overflow-x-auto p-1 leading-relaxed" dir="ltr">
                   {apkBuildCommands}
                 </pre>
-                <p className="text-[11px] text-slate-400 leading-relaxed pt-1 border-t border-slate-800">
-                  يتوفر ملف APK الناتج في المسار:{' '}
-                  <span className="font-mono text-slate-200" dir="ltr">
-                    android/app/build/outputs/apk/debug/app-debug.apk
-                  </span>
-                </p>
-              </div>
-
-              <div className="p-4 bg-slate-50 dark:bg-[#0d141a] rounded-2xl border border-slate-200 dark:border-slate-800 space-y-1.5">
-                <h4 className="text-xs font-bold text-slate-800 dark:text-white">
-                  البديل السريع بدون تثبيت Android Studio:
-                </h4>
-                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                  بعد نشر التطبيق على أي استضافة HTTPS، يمكنك إدخال رابط الموقع في منصة <b>PWABuilder</b> لاستخراج حزمة APK موقعة جاهزة للنشر على Google Play أو التثبيت المباشر.
-                </p>
               </div>
             </div>
           )}
